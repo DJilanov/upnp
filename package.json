@@ -1,0 +1,21 @@
+{
+  "name": "dlna-movie-server",
+  "version": "1.0.0",
+  "description": "Simple DLNA server to stream movies from Downloads/movies to Philips OLED TV",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "dlna",
+    "upnp",
+    "media-server",
+    "movies",
+    "philips-tv"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "upnpserver": "^3.0.2"
+  }
+}
